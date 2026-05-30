@@ -53,7 +53,7 @@ namespace LibraryMS.Forms
             var lblTagline = new Label
             {
                 Text      = "Welcome Back!",
-                Font      = new Font("Segoe UI", 26f, FontStyle.Bold),
+                Font      = new Font("Segoe UI", 24f, FontStyle.Bold),
                 ForeColor = Color.White,
                 AutoSize  = true,
                 BackColor = Color.Transparent,
