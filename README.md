@@ -117,16 +117,6 @@ public static Color Success     = Color.FromArgb(100, 200, 150); // mint green
 
 ---
 
-## 👥 Partner Task Split
-
-| Partner A (Backend)             | Partner B (Frontend/UI)              |
-|---------------------------------|--------------------------------------|
-| DataStore.cs — business logic   | Theme.cs — colours & fonts           |
-| Models.cs — data classes        | UIControls.cs — custom controls      |
-| Add EF Core / SQLite later      | LoginForm, MainForm layout           |
-| Authentication logic            | BooksPage, MembersPage forms         |
-| Fine calculation                | IssuePage, TransactionsPage UI       |
-
 ---
 
 ## 📋 Fine Rules
