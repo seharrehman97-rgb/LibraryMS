@@ -8,7 +8,7 @@ using LibraryMS.Models;
 
 namespace LibraryMS.Forms
 {
-    [cite_start]// Main container shell handling user session tracking and page routing 
+    // Main container shell handling user session tracking and page routing
     public class MainForm : Form
     {
         private Panel _sidebar, _contentArea;
@@ -26,14 +26,14 @@ namespace LibraryMS.Forms
             BackColor = Theme.Background;
             FormBorderStyle = FormBorderStyle.Sizable;
 
-            [cite_start]// Business Rule: Update compliance and loan state globally before building the workspace 
+            // Business Rule: Update compliance and loan state globally before building the workspace
             DataStore.RefreshOverdueStatus();
 
             BuildLayout();
             ShowPage(new DashboardPage(), "🏠  Dashboard");
         }
 
-        [cite_start]// Method Purpose: Synthesizes main structure frame boundaries (Sidebar Navigation, Header, Viewport) 
+        // Method Purpose: Synthesizes main structure frame boundaries (Sidebar Navigation, Header, Viewport)
         private void BuildLayout()
         {
             // ── Sidebar ─────────────────────────────────────────────
@@ -144,7 +144,7 @@ namespace LibraryMS.Forms
             Controls.Add(_sidebar);
         }
 
-        [cite_start]// Factory Method: Instantiates standardized navigation items injected with modular routing hooks 
+        // Factory Method: Instantiates standardized navigation items injected with modular routing hooks
         private Button NavBtn(string text, Action onClick)
         {
             var btn = new Button
@@ -167,7 +167,7 @@ namespace LibraryMS.Forms
 
             btn.Click += (s, e) =>
             {
-                [cite_start]// UI State Update: Toggles background color states to dynamically signal active view context 
+                // UI State Update: Toggles background color states to dynamically signal active view context
                 if (_activeBtn != null) _activeBtn.BackColor = Color.Transparent;
                 btn.BackColor = Theme.SidebarHover;
                 _activeBtn = btn;
@@ -176,7 +176,7 @@ namespace LibraryMS.Forms
             return btn;
         }
 
-        [cite_start]// Architectural Router: Flushes viewport memory buffers and dynamically hot-swaps active User Controls 
+        // Architectural Router: Flushes viewport memory buffers and dynamically hot-swaps active User Controls
         public void ShowPage(Control page, string title)
         {
             _lblCurrentPage.Text = title;
